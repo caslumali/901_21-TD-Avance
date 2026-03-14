@@ -1,6 +1,11 @@
 
 # UE901_21 - Advanced Remote Sensing
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![GDAL](https://img.shields.io/badge/GDAL-5CAE58?style=flat)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat&logo=qgis&logoColor=white)
+
 **Supervised classification of forest tree species in the Toulouse region using Sentinel-2 time series and BD Forêt V2 data**  
 📍 *SIGMA Master – Advanced Remote Sensing Module (UE901)*
 
